@@ -1,0 +1,7 @@
+{
+  "name": "Vocabulary Builder",
+  "description": "An interactive app to learn English and Spanish vocabulary with quizzes and AI-powered reading practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
